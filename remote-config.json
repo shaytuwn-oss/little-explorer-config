@@ -2,7 +2,7 @@
   "latest_version": "1.0.0",
   "min_supported_version": "1.0.0",
   "force_update": false,
-  "maintenance_mode": true,
+  "maintenance_mode": false,
   "update_title": "تحديث مطلوب",
   "update_message": "يرجى تحديث التطبيق للاستمرار في استخدام أحدث المراحل والميزات.",
   "download_url": "https://github.com/shaytuwn-oss/little-explorer-config/releases/latest",
