@@ -2,7 +2,13 @@
   "latest_version": "1.0.0",
   "min_supported_version": "1.0.0",
   "force_update": false,
-  "maintenance_mode": false,
+  "maintenance_mode": true,
+  "maintenance_title": "التطبيق قيد الصيانة",
+  "maintenance_message": "التطبيق حالياً في الصيانة لتحسين الأداء وإضافة ميزات جديدة. نعتذر عن الإزعاج.",
+  "maintenance_end_at": "2026-12-15T18:30:00Z",
+  "bypass_emails": [
+    "shaytuwn@gmail.com"
+  ],
   "update_title": "تحديث مطلوب",
   "update_message": "يرجى تحديث التطبيق للاستمرار في استخدام أحدث المراحل والميزات.",
   "download_url": "https://github.com/shaytuwn-oss/little-explorer-config/releases/latest",
