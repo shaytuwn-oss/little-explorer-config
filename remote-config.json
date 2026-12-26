@@ -16,7 +16,7 @@
   "min_supported_version_code": 1,
   "app_id": "com.kidslearning.littleexplorer",
   "min_version_code": 1,
-  "latest_version_code": 2,
+  "latest_version_code": 1,
   "maintenance": false,
   "maintenance_message_ar": "التطبيق حالياً في الصيانة لتحسين الأداء وإضافة ميزات جديدة. نعتذر عن الإزعاج.",
   "apk_url": "https://github.com/shaytuwn-oss/little-explorer-config/releases/latest",
