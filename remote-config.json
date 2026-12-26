@@ -1,7 +1,7 @@
 {
   "latest_version": "1.0.0",
   "min_supported_version": "1.0.0",
-  "maintenance_mode": true,
+  "maintenance_mode": false,
   "maintenance_title": "التطبيق قيد الصيانة",
   "maintenance_message": "التطبيق حالياً في الصيانة لتحسين الأداء وإضافة ميزات جديدة. نعتذر عن الإزعاج.",
   "maintenance_end_at": "2026-12-15T18:30:00Z",
@@ -17,10 +17,10 @@
   "app_id": "com.kidslearning.littleexplorer",
   "min_version_code": 1,
   "latest_version_code": 4,
-  "maintenance": true,
+  "maintenance": false,
   "maintenance_message_ar": "التطبيق حالياً في الصيانة لتحسين الأداء وإضافة ميزات جديدة. نعتذر عن الإزعاج.",
   "apk_url": "https://github.com/shaytuwn-oss/little-explorer-config/releases/latest",
-  "force_update": false,
+  "force_update": true,
   "announcement": {
     "enabled": false,
     "title": "السلام عليكم ",
