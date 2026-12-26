@@ -22,8 +22,8 @@
   "apk_url": "https://github.com/shaytuwn-oss/little-explorer-config/releases/latest",
   "force_update": false,
   "announcement": {
-    "enabled": false,
-    "title": "",
+    "enabled": true,
+    "title": "السلام عليكم ",
     "body": ""
   },
   "blocked_devices": []
